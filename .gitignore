@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+venv/
+chatbot.db
+chatbot.db-shm
+chatbot.db-wal
+.DS_Store
